@@ -1,0 +1,76 @@
+div{
+    background-color:rgb(169, 239, 193) ;
+    height: 300px;
+    border: 10px;
+    border-color: green;
+    margin: 30px 0 30px 0;
+}
+
+.header{
+height: 50px;
+}
+
+h1{
+    font-size: 30px;
+color: green;
+}
+p{
+    text-align: center;
+}
+
+img{
+    height: 250px;
+    border-radius: 10px;
+}
+button{
+    width: 200px; 
+border-radius: 20px;
+background-color: rgb(148, 141, 218);
+height: 60px;
+transition: 1s;
+}
+button:hover{
+    height: 70px;
+    width: 230px;
+    background-color: white;
+    color: red;
+transition: 1s;
+box-shadow: 20px 20px 10px rgb(27, 46, 27);
+}
+
+button:active{
+    border-radius: 30px;
+    background-color: crimson;
+    
+}
+
+a:link{
+    color: rebeccapurple;
+    font-weight: 100;
+}
+
+a:visited{
+    color: rgb(16, 59, 59);
+    font-family:'Courier New', Courier, monospace;
+}
+
+#head{
+    height: 30px;
+}  
+    .footer.parent{
+    height: 100px;
+    
+}
+
+.bl1{
+    color:rgb(181, 136, 136) ;
+    background-color: brown;
+}
+
+.bl2{
+    color: rgb(27, 46, 27);
+    background-color: green;
+}
+body{
+    background-color: blue;
+}
